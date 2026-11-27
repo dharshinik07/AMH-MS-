@@ -78,10 +78,10 @@ test.describe("Sidebar and Navigation Brand UI Verification", () => {
     const pillBg = await activePill.evaluate((el) => window.getComputedStyle(el).backgroundImage);
     expect(pillBg).toContain("linear-gradient");
 
-    // Verify the hero section styling ("Good afternoon," / "Sundararajan")
-    const heroGreeting = page.locator("h2").filter({ hasText: /Sundararajan/ });
+    // Verify the hero section styling ("Good afternoon," / "Subha Ananthi")
+    const heroGreeting = page.locator("h2").filter({ hasText: /Subha Ananthi/ });
     await expect(heroGreeting).toBeVisible();
-    await expect(heroGreeting).toContainText("Sundararajan");
+    await expect(heroGreeting).toContainText("Subha Ananthi");
 
     // Verify collection progress bar collected segment uses linear-gradient
     const collectedBar = page.locator("div.bg-gold-gradient").filter({

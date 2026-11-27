@@ -260,7 +260,7 @@ export function HostelProvider({ children }: { children: React.ReactNode }) {
         setAuditLogs([
           {
             id: "log-init",
-            user_name: "A. Sundararajan (Owner)",
+            user_name: "Subha Ananthi (Owner)",
             action: "SYSTEM_INIT",
             entity_type: "SYSTEM",
             created_at: new Date().toISOString(),

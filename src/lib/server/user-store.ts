@@ -126,7 +126,7 @@ export function loadUsers(): StoredUser[] {
       username: ownerUser,
       username_lower: normalizeUsername(ownerUser),
       email: COMPANY.email,
-      full_name: "A. Sundararajan (Owner)",
+      full_name: "Subha Ananthi (Owner)",
       phone: COMPANY.phone,
       role: "owner",
       password_hash: hashPassword(ownerPass),

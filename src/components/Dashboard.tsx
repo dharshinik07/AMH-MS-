@@ -176,7 +176,7 @@ export function Dashboard({
             <h2 className="font-serif-heading text-[22px] sm:text-[32px] font-bold text-white tracking-tight leading-tight">
               {greeting},{" "}
               <span className="bg-gradient-to-r from-[#D6AB47] to-[#E2BF6C] bg-clip-text text-transparent font-serif-heading font-bold">
-                Sundararajan
+                Subha Ananthi
               </span>
             </h2>
             <p className="text-[12px] sm:text-[14px] text-[#B8C4D4] mt-1">

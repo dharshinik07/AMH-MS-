@@ -20,7 +20,7 @@ export const INITIAL_USERS: User[] = [
     username: 'Aishowner',
     username_lower: 'aishowner',
     email: COMPANY.email,
-    full_name: 'A. Sundararajan (Owner)',
+    full_name: 'Subha Ananthi (Owner)',
     phone: COMPANY.phone,
     role: 'owner',
     uses_initial_password: true,
